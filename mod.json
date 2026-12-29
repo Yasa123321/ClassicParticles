@@ -1,0 +1,15 @@
+{
+  "geode": "v6.2.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "classicparticles.legacy",
+  "name": "Classic Particles",
+  "version": "v0.2.0",
+  "developer": "Community project",
+  "description": "Experimental classic-style player particle resource overrides for Geometry Dash.",
+  "tags": [
+    "gameplay",
+    "enhancement"
+  ]
+}
